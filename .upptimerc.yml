@@ -35,6 +35,8 @@ sites:
   url: https://rpc.tzkt.io/shadownet/chains/main/blocks/head/header
 - name: snet [tezosfoundation] (https://rpc.snet.teztnets.com)
   url: https://rpc.snet.teztnets.com/chains/main/blocks/head/header
+- name: ushuaia2net [tezosfoundation] (https://rpc.ushuaia2net.teztnets.com)
+  url: https://rpc.ushuaia2net.teztnets.com/chains/main/blocks/head/header
 - name: ushuaianet [tezosfoundation] (https://rpc.ushuaianet.teztnets.com)
   url: https://rpc.ushuaianet.teztnets.com/chains/main/blocks/head/header
 - name: ushuaianet [trilitech] (https://tezos-ushuaianet.octez.io)
