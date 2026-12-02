@@ -1,7 +1,7 @@
 url: https://tezos-ushuaianet.octez.io/chains/main/blocks/head/header
-status: down
-code: 404
-responseTime: 54
-lastUpdated: 2026-12-01T11:19:09.704Z
+status: up
+code: 200
+responseTime: 543
+lastUpdated: 2026-12-02T17:55:42.429Z
 startTime: 2026-10-09T06:27:05.675Z
 generator: Upptime <https://github.com/upptime/upptime>
