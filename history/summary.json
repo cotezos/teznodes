@@ -22,17 +22,17 @@
     "url": "https://octez-mainnet-archive.octez.io/chains/main/blocks/head/header",
     "icon": "https://icons.duckduckgo.com/ip3/octez-mainnet-archive.octez.io.ico",
     "slug": "mainnet-octez-https-octez-mainnet-archive-octez-io",
-    "status": "down",
-    "uptime": "98.84%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "97.96%",
-    "uptimeMonth": "99.38%",
-    "uptimeYear": "98.84%",
-    "time": 707,
-    "timeDay": 585,
-    "timeWeek": 597,
-    "timeMonth": 1042,
-    "timeYear": 707,
+    "status": "up",
+    "uptime": "98.76%",
+    "uptimeDay": "86.76%",
+    "uptimeWeek": "96.07%",
+    "uptimeMonth": "98.95%",
+    "uptimeYear": "98.76%",
+    "time": 704,
+    "timeDay": 446,
+    "timeWeek": 555,
+    "timeMonth": 1017,
+    "timeYear": 704,
     "dailyMinutesDown": {
       "2026-09-17": 233,
       "2026-09-21": 348,
@@ -45,7 +45,7 @@
       "2026-11-22": 28,
       "2026-12-17": 175,
       "2026-12-16": 30,
-      "2026-12-18": 1
+      "2026-12-18": 191
     }
   },
   {
@@ -63,7 +63,7 @@
     "timeDay": 213,
     "timeWeek": 1095,
     "timeMonth": 953,
-    "timeYear": 398,
+    "timeYear": 399,
     "dailyMinutesDown": {
       "2026-03-11": 22,
       "2026-10-13": 195,
@@ -150,7 +150,7 @@
     "timeDay": 237,
     "timeWeek": 338,
     "timeMonth": 376,
-    "timeYear": 1993,
+    "timeYear": 1996,
     "dailyMinutesDown": {
       "2026-02-11": 26,
       "2026-02-12": 44,
@@ -261,7 +261,7 @@
     "timeDay": 770,
     "timeWeek": 674,
     "timeMonth": 654,
-    "timeYear": 787,
+    "timeYear": 772,
     "dailyMinutesDown": {
       "2025-12-19": 44,
       "2025-12-27": 30,
@@ -344,7 +344,7 @@
     "timeDay": 530,
     "timeWeek": 415,
     "timeMonth": 232,
-    "timeYear": 211,
+    "timeYear": 210,
     "dailyMinutesDown": {}
   },
   {
@@ -380,7 +380,7 @@
     "timeDay": 2171,
     "timeWeek": 1203,
     "timeMonth": 718,
-    "timeYear": 431,
+    "timeYear": 432,
     "dailyMinutesDown": {
       "2025-12-19": 44,
       "2026-02-16": 158,
