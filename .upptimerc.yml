@@ -45,6 +45,8 @@ sites:
   url: https://tezos-ushuaianet.octez.io/chains/main/blocks/head/header
 - name: ushuaianet [tzkt] (https://rpc.tzkt.io/ushuaianet)
   url: https://rpc.tzkt.io/ushuaianet/chains/main/blocks/head/header
+- name: viennanet [tezosfoundation] (https://rpc.viennanet.teztnets.com)
+  url: https://rpc.viennanet.teztnets.com/chains/main/blocks/head/header
 # END sites managed by update_upptimerc.yml
 
 status-website:
