@@ -1,7 +1,7 @@
 url: https://rpc.snet.teztnets.com/chains/main/blocks/head/header
-status: up
-code: 200
-responseTime: 232
-lastUpdated: 2026-12-18T01:50:55.898Z
+status: down
+code: 503
+responseTime: 109
+lastUpdated: 2026-12-18T16:29:42.247Z
 startTime: 2026-08-13T02:41:59.888Z
 generator: Upptime <https://github.com/upptime/upptime>
