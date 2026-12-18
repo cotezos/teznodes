@@ -1,7 +1,7 @@
 url: https://octez-mainnet-archive.octez.io/chains/main/blocks/head/header
-status: up
-code: 200
-responseTime: 796
-lastUpdated: 2026-12-18T01:50:46.405Z
+status: down
+code: 503
+responseTime: 374
+lastUpdated: 2026-12-18T20:44:44.257Z
 startTime: 2026-07-23T15:06:37.903Z
 generator: Upptime <https://github.com/upptime/upptime>
