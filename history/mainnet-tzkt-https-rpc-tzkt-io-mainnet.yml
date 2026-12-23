@@ -1,7 +1,7 @@
 url: https://rpc.tzkt.io/mainnet/chains/main/blocks/head/header
 status: up
 code: 200
-responseTime: 628
-lastUpdated: 2026-12-22T03:36:15.109Z
+responseTime: 607
+lastUpdated: 2026-12-23T02:58:56.141Z
 startTime: 2025-02-14T20:53:46.377Z
 generator: Upptime <https://github.com/upptime/upptime>
