@@ -53,16 +53,16 @@
     "url": "https://mainnet.smartpy.io/chains/main/blocks/head/header",
     "icon": "https://icons.duckduckgo.com/ip3/mainnet.smartpy.io.ico",
     "slug": "mainnet-smartpy-https-mainnet-smartpy-io",
-    "status": "down",
-    "uptime": "95.90%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "92.34%",
+    "status": "up",
+    "uptime": "95.85%",
+    "uptimeDay": "67.29%",
+    "uptimeWeek": "95.33%",
+    "uptimeMonth": "98.92%",
+    "uptimeYear": "92.25%",
     "time": 381,
-    "timeDay": 231,
-    "timeWeek": 347,
-    "timeMonth": 557,
+    "timeDay": 246,
+    "timeWeek": 340,
+    "timeMonth": 549,
     "timeYear": 400,
     "dailyMinutesDown": {
       "2026-03-11": 22,
@@ -97,7 +97,7 @@
       "2026-09-15": 829,
       "2026-10-17": 272,
       "2026-10-27": 66,
-      "2027-01-01": 1
+      "2027-01-01": 471
     }
   },
   {
