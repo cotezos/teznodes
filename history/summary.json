@@ -13,7 +13,7 @@
     "time": 194,
     "timeDay": 165,
     "timeWeek": 152,
-    "timeMonth": 172,
+    "timeMonth": 174,
     "timeYear": 194,
     "dailyMinutesDown": {}
   },
@@ -31,7 +31,7 @@
     "time": 701,
     "timeDay": 632,
     "timeWeek": 740,
-    "timeMonth": 976,
+    "timeMonth": 990,
     "timeYear": 701,
     "dailyMinutesDown": {
       "2026-09-17": 233,
@@ -53,17 +53,17 @@
     "url": "https://mainnet.smartpy.io/chains/main/blocks/head/header",
     "icon": "https://icons.duckduckgo.com/ip3/mainnet.smartpy.io.ico",
     "slug": "mainnet-smartpy-https-mainnet-smartpy-io",
-    "status": "up",
-    "uptime": "95.89%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "status": "down",
+    "uptime": "95.90%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "92.34%",
     "time": 381,
-    "timeDay": 278,
-    "timeWeek": 371,
-    "timeMonth": 567,
-    "timeYear": 401,
+    "timeDay": 231,
+    "timeWeek": 347,
+    "timeMonth": 557,
+    "timeYear": 400,
     "dailyMinutesDown": {
       "2026-03-11": 22,
       "2026-10-13": 195,
@@ -96,7 +96,8 @@
       "2026-09-16": 1440,
       "2026-09-15": 829,
       "2026-10-17": 272,
-      "2026-10-27": 66
+      "2026-10-27": 66,
+      "2027-01-01": 1
     }
   },
   {
@@ -131,7 +132,7 @@
     "time": 194,
     "timeDay": 160,
     "timeWeek": 174,
-    "timeMonth": 171,
+    "timeMonth": 172,
     "timeYear": 194,
     "dailyMinutesDown": {}
   },
@@ -149,7 +150,7 @@
     "time": 1648,
     "timeDay": 349,
     "timeWeek": 430,
-    "timeMonth": 386,
+    "timeMonth": 380,
     "timeYear": 1988,
     "dailyMinutesDown": {
       "2026-02-11": 26,
@@ -226,15 +227,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/tezos-mainnet.octez.io.ico",
     "slug": "mainnet-trilitech-https-tezos-mainnet-octez-io",
     "status": "up",
-    "uptime": "99.43%",
+    "uptime": "99.44%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.37%",
-    "uptimeYear": "99.43%",
+    "uptimeYear": "99.44%",
     "time": 610,
     "timeDay": 570,
     "timeWeek": 939,
-    "timeMonth": 966,
+    "timeMonth": 982,
     "timeYear": 610,
     "dailyMinutesDown": {
       "2026-09-17": 233,
@@ -260,7 +261,7 @@
     "time": 821,
     "timeDay": 544,
     "timeWeek": 627,
-    "timeMonth": 629,
+    "timeMonth": 634,
     "timeYear": 722,
     "dailyMinutesDown": {
       "2026-02-14": 39,
@@ -286,7 +287,7 @@
     "time": 504,
     "timeDay": 603,
     "timeWeek": 569,
-    "timeMonth": 577,
+    "timeMonth": 580,
     "timeYear": 504,
     "dailyMinutesDown": {}
   },
@@ -340,7 +341,7 @@
     "time": 215,
     "timeDay": 167,
     "timeWeek": 158,
-    "timeMonth": 253,
+    "timeMonth": 256,
     "timeYear": 207,
     "dailyMinutesDown": {}
   },
@@ -358,7 +359,7 @@
     "time": 461,
     "timeDay": 515,
     "timeWeek": 563,
-    "timeMonth": 542,
+    "timeMonth": 546,
     "timeYear": 461,
     "dailyMinutesDown": {}
   },
@@ -376,7 +377,7 @@
     "time": 383,
     "timeDay": 810,
     "timeWeek": 786,
-    "timeMonth": 823,
+    "timeMonth": 833,
     "timeYear": 457,
     "dailyMinutesDown": {
       "2026-02-16": 158,
@@ -436,7 +437,7 @@
     "time": 197,
     "timeDay": 95,
     "timeWeek": 177,
-    "timeMonth": 161,
+    "timeMonth": 164,
     "timeYear": 197,
     "dailyMinutesDown": {}
   },
@@ -454,7 +455,7 @@
     "time": 839,
     "timeDay": 770,
     "timeWeek": 820,
-    "timeMonth": 845,
+    "timeMonth": 848,
     "timeYear": 839,
     "dailyMinutesDown": {}
   },
